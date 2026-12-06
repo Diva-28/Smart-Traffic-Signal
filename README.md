@@ -161,10 +161,3 @@ Originally built for the Data Structures and Applications course at B.M.S. Colle
 
 MIT — see [LICENSE](LICENSE).
 
-## Author
-
-**Krish Ramesh Pareet**
-B.E. Computer Science and Business Systems, B.M.S. College of Engineering
-
-- GitHub: [@krishrp1](https://github.com/krishrp1)
-- LinkedIn: [krish-pareet](https://www.linkedin.com/in/krish-pareet-3b949031b/)
